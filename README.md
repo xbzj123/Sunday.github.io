@@ -1,6 +1,18 @@
 为达到观影效果，建议将网址复制到浏览器播放。
 
-
+-------------------------------------------------------------
+  * #2026.1212论坛:在真理里得自由——超越时局，仰望宝座(上午场）
+    * [2026.1212论坛 上午场：仰望宝座](https://www.asuswebstorage.com/navigate/a/#/s/1B84A6AE8CB24210B53BB070001CAECEY)
+    * [王志勇：宝座、主权与本分](https://www.asuswebstorage.com/navigate/a/#/s/29CE43FAACBC488CAAE5BEC8CECAA1ACY)
+    * [丛日云：现代文明的基督教根基与移民问题](https://www.asuswebstorage.com/navigate/a/#/s/33DED6936D0F47B78F36616D72B1B200Y)
+    * [刘军宁：上帝之下，人民治理——从十诫看2026年美国中期选举](https://www.asuswebstorage.com/navigate/a/#/s/239491F1823C47F8BDDCC0DDC7966A82YY)
+    * [赵晓：中美博弈与神的主权](https://www.asuswebstorage.com/navigate/a/#/s/D8E9B061F4E84F4FA50AF677B8301EA2Y)
+  
+   * #2026.1212论坛:在真理里得自由——超越时局，仰望宝座(下午场）
+    * [2026.1212论坛 下午场：从今天看未来](https://www.asuswebstorage.com/navigate/a/#/s/42D5DB93A98A46B696A33DB684F215E0Y)
+    * [蔡慎坤：从美国中期选举看中美关系和华人的处境](https://www.asuswebstorage.com/navigate/a/#/s/F2390F4BA0304E8888614DB9B2CA9C1BY)
+    * [马方：如何选择托举之地](https://www.asuswebstorage.com/navigate/a/#/s/99DCE2FFCC86494296472B67CF3FA7D1Y)
+    * [2026.1212论坛_圆桌论坛·全体嘉宾圆桌对谈与听众问答](https://www.asuswebstorage.com/navigate/a/#/s/10D0F8392CA340758FA9A022FA4370B0Y)
 -------------------------------------------------------------
   * [261206-赵晓证道：活泼的盼望](https://www.asuswebstorage.com/navigate/a/#/s/B88747F278AC4C6A89ADDA1BD4A89AE1Y)
 -------------------------------------------------------------
