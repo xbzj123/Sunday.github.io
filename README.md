@@ -9,10 +9,10 @@
     * [赵晓：中美博弈与神的主权](https://www.asuswebstorage.com/navigate/a/#/s/D8E9B061F4E84F4FA50AF677B8301EA2Y)
   
    * #2026.1212论坛:在真理里得自由——超越时局，仰望宝座(下午场）
-    * [2026.1212论坛 下午场：从今天看未来](https://www.asuswebstorage.com/navigate/a/#/s/42D5DB93A98A46B696A33DB684F215E0Y)
-    * [蔡慎坤：从美国中期选举看中美关系和华人的处境](https://www.asuswebstorage.com/navigate/a/#/s/F2390F4BA0304E8888614DB9B2CA9C1BY)
-    * [马方：如何选择托举之地](https://www.asuswebstorage.com/navigate/a/#/s/99DCE2FFCC86494296472B67CF3FA7D1Y)
-    * [2026.1212论坛_圆桌论坛·全体嘉宾圆桌对谈与听众问答](https://www.asuswebstorage.com/navigate/a/#/s/10D0F8392CA340758FA9A022FA4370B0Y)
+     * [2026.1212论坛 下午场：从今天看未来](https://www.asuswebstorage.com/navigate/a/#/s/42D5DB93A98A46B696A33DB684F215E0Y)
+     * [蔡慎坤：从美国中期选举看中美关系和华人的处境](https://www.asuswebstorage.com/navigate/a/#/s/F2390F4BA0304E8888614DB9B2CA9C1BY)
+     * [马方：如何选择托举之地](https://www.asuswebstorage.com/navigate/a/#/s/99DCE2FFCC86494296472B67CF3FA7D1Y)
+     * [2026.1212论坛_圆桌论坛·全体嘉宾圆桌对谈与听众问答](https://www.asuswebstorage.com/navigate/a/#/s/10D0F8392CA340758FA9A022FA4370B0Y)
 -------------------------------------------------------------
   * [261206-赵晓证道：活泼的盼望](https://www.asuswebstorage.com/navigate/a/#/s/B88747F278AC4C6A89ADDA1BD4A89AE1Y)
 -------------------------------------------------------------
