@@ -2,11 +2,11 @@
 
 
 -------------------------------------------------------------
-  * [261227周斌-懂得感恩](https://www.asuswebstorage.com/navigate/a/#/s/C9C0D13117A94D59A12CBE100F7AF855Y)
+  * [261227-周斌牧师证道：懂得感恩](https://www.asuswebstorage.com/navigate/a/#/s/C9C0D13117A94D59A12CBE100F7AF855Y)
 -------------------------------------------------------------
-  * [261220赵晓-守约的神，永恒的盼望](https://www.asuswebstorage.com/navigate/a/#/s/8B217DDEA7D44C6583D214BA56D605FAY)
+  * [261220-赵晓证道：守约的神，永恒的盼望](https://www.asuswebstorage.com/navigate/a/#/s/8B217DDEA7D44C6583D214BA56D605FAY)
 -------------------------------------------------------------
-  * [261213_雪薇证道：从梁杰财遇害案——看唯有耶稣能救罪人](https://www.asuswebstorage.com/navigate/a/#/s/26F1AC4BD90C4ECB997A2D3F04AD0E4DY)
+  * [261213-雪薇证道：从梁杰财遇害案——看唯有耶稣能救罪人](https://www.asuswebstorage.com/navigate/a/#/s/26F1AC4BD90C4ECB997A2D3F04AD0E4DY)
 -------------------------------------------------------------
   * #2026.1212论坛:在真理里得自由——超越时局，仰望宝座(上午场）
     * [2026.1212论坛 上午场：仰望宝座](https://www.asuswebstorage.com/navigate/a/#/s/1B84A6AE8CB24210B53BB070001CAECEY)
